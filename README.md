@@ -10,6 +10,7 @@ I'm a computer science student who builds complete systems: firmware, backend se
 | --- | --- | --- |
 | [**WaterFlex Technician Scheduler**](https://ethan-mcgee.github.io/projects/waterflex-scheduler) · [code](https://github.com/ethan-mcgee/waterflex-scheduler-java) | Booking and dispatch scheduler that offers customers real arrival windows and plans technicians' days on real roads, behind a public API. Freelance. | Java, Spring Boot, Timefold, Next.js, PostgreSQL, GraphHopper |
 | [**WaterFlex Salt Monitor**](https://ethan-mcgee.github.io/projects/waterflex-salt-monitor) · [code](https://github.com/ethan-mcgee/waterflex-salt) | IoT fleet monitor: an ESP32 sensor in each salt tank, a .NET backend that opens delivery tickets automatically, and a React ops console. Freelance. | C#, .NET, C++, ESP32, React, AWS |
+| [**Clash Royale Agent for One Deck**](https://ethan-mcgee.github.io/projects/clash-ai) · [code](https://github.com/ethan-mcgee/clash-ai) | Agent that plays Piggies EQ, trained by imitation learning and PPO self-play on a tick-exact simulator, all on one GPU. It wins 96% of games against decks it never trained on. Personal project. | Python, PyTorch, Java, ONNX |
 | [**LLMs on One Consumer GPU**](https://ethan-mcgee.github.io/projects/llm-inference-benchmark) · [code](https://github.com/ethan-mcgee/Capstone) | Benchmark harness comparing resident, streamed and hybrid ways to run Llama 3.1 8B and Qwen3 14B on an RTX 3090 Ti. Capstone. | Python, PyTorch, Transformers, CUDA |
 
 ### Tech I work with
